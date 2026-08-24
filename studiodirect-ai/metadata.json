@@ -1,0 +1,6 @@
+{
+  "name": "CinePost AI",
+  "description": "AI Professional Video Editor & Post-Production Director with timeline inspection, preservation locks, cinematic grading, speed ramps, and multi-track pacing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
